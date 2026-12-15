@@ -11,6 +11,7 @@ Best launcher alternatives to stock Android.
 | **KISS Launcher** | F-Droid | ⭐⭐⭐ | Ultra-minimal, search-driven |
 | **Hyperion Launcher** | Play | ⭐⭐⭐⭐ | Lightweight, customizable |
 | **Evie Launcher** | Play | ⭐⭐⭐ | Search + AI suggestions |
+| **[ReClaim](https://play.google.com/store/apps/details?id=com.reclaim.launcher)** | Play | — | Free minimalist launcher: calm text-list home screen, short pause before distracting apps, scheduled app blocking |
 
 **Best for customization:** Nova Launcher
 **Best for FOSS:** Lawnchair
