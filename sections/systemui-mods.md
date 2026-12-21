@@ -10,7 +10,8 @@ Customize the Android system UI — status bar, quick settings, lockscreen, noti
 | **Iconify** | LSPosed module | Full SystemUI theming — icons, colors, animations |
 | **SystemUI Tuner** | Play Store app | Unlock hidden status bar tweaks (battery %, headers only) |
 | **Custom Status Bar Clock** | Xposed module | Change clock format, hide date, add emoji |
-| **Navbar Customizer** | Magisk module | Hide/customize navigation buttons |
+| **Navbar Customizer** | Magisk module | Hide/customize navigation buttons | 
+| [**Mohnish Island**](https://github.com/mohnish-ydv/mohnish-island) | Android app (no root) | Dynamic Island-style live activity pill: music, calls, charging with live watts, timers, navigation. Free and open source (MIT), no INTERNET permission |
 
 ## Quick Settings Panel
 
