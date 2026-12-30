@@ -10,6 +10,7 @@ Best custom launchers for Android — home screen customization, icon packs, wid
 | **KISS Launcher** | Ultra-minimal search-based, FOSS | [F-Droid](https://f-droid.org/en/packages/fr.neamar.kiss/) |
 | **Omega Launcher** | Pixel Launcher fork, Material You | [GitHub](https://github.com/otakuhqz/Omega) |
 | **Kvaesitso** | Material You, search-first, FOSS | [GitHub](https://github.com/MM2-0/Kvaesitso) |
+| **DastLauncher** | One-handed app list, alphabet rail, offline search, Material You, icon packs | [GitHub](https://github.com/danielsebesta/DastLauncher) |
 
 ## Icon Packs
 
